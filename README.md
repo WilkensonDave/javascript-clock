@@ -1,3 +1,9 @@
 ![Alt text](clock.PNG)
-[![Watch the video] (https://raw.githubusercontent.com/WilkensonDave/javascript-clock/master/assets/Document and 1 more page - Personal - Microsoft​ Edge 2025-10-01 21-45-14.mp4)]
 
+
+# I used html, css, and Javascript to build this simple clock app.
+
+    By building this app, I strengthen my knowledge on how to use the date 
+    method and how to set time intervals in Javascript to constantly update the DOM.
+
+    This was a great opportunity for me to practice the DOM, which I already know a lot about from building various projects. 
